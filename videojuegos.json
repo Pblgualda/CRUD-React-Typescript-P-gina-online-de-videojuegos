@@ -1,0 +1,63 @@
+{
+  "videojuegos": [
+    {
+      "nombre": "Breath of the Wild",
+      "anioLanzamiento": 2017,
+      "generos": [
+        "Acción",
+        "Puzzle"
+      ],
+      "numeroJugadores": 1,
+      "desarrolladora": "Nintendo",
+      "precio": 59.99,
+      "idiomas": [
+        "Español",
+        "Inglés",
+        "Japonés",
+        "Alemán",
+        "Francés",
+        "Italiano"
+      ],
+      "plataformas": "Solo Consolas",
+      "descatalogado": false,
+      "id": 1
+    },
+    {
+      "id": 3,
+      "nombre": "Stardew Valley",
+      "anioLanzamiento": 2016,
+      "generos": [
+        "Simulación",
+        "Rol"
+      ],
+      "numeroJugadores": 4,
+      "desarrolladora": "ConcernedApe",
+      "precio": 13.99,
+      "idiomas": [
+        "Español",
+        "Inglés",
+        "Japonés"
+      ],
+      "plataformas": "PC y Consolas",
+      "descatalogado": false
+    },
+    {
+      "nombre": "Super Mario Bros",
+      "anioLanzamiento": 1989,
+      "generos": [
+        "Acción",
+        "Aventura"
+      ],
+      "numeroJugadores": 2,
+      "desarrolladora": "Nintendo",
+      "precio": 19.99,
+      "idiomas": [
+        "Inglés",
+        "Japonés"
+      ],
+      "plataformas": "Solo PC",
+      "descatalogado": true,
+      "id": 4
+    }
+  ]
+}
